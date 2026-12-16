@@ -57,7 +57,7 @@
           | 本地 Ollama | http://localhost:11434/v1 |
           | vLLM | http://你的服务器:8000/v1 |
 
-  3. 和 agent 对话
+  - 和 agent 对话
       ```
       """第 1 章 让 mini-workbuddy 开口说第一句话。
       
