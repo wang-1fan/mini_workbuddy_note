@@ -34,6 +34,7 @@
           ```
           base_url 的取值:
           | 服务商 | OPENAI_BASE_URL |
+          | --- | --- |
           | DeepSeek | https://api.deepseek.com |
           | 阿里百炼（兼容模式） | https://dashscope.aliyuncs.com/compatible-mode/v1 |
           | 月之暗面	| https://api.moonshot.cn/v1 |
