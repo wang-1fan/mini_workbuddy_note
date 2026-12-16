@@ -59,8 +59,9 @@
 
 - 和 agent 对话
   ```
-  """第 1 章 让 mini-workbuddy 开口说第一句话。
-  
+  """
+  python main.py
+  第 1 章 让 mini-workbuddy 开口说第一句话。
   这一章只做一件事，就是创建一个 Agent，然后和它聊几轮。
   """
       
@@ -167,7 +168,6 @@
       except KeyboardInterrupt:
           print("\n（已中断）")
   ```
-  运行
-  ` cd code/ch01 && python main.py `
+  运行  
+  ` cd code/ch01 && python main.py `  
   <img width="1450" height="256" alt="image" src="https://github.com/user-attachments/assets/7b3b5498-ddcd-4603-ada5-29642479bfd8" />
-
