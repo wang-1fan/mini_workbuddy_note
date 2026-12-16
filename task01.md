@@ -26,8 +26,9 @@
           ```
           AgentScope 官方文档见 https://docs.agentscope.io/zh/versions/2.0.11
   2. 如何接入模型
-      1. .env文件
+      1. 环境文件
           ```
+          # .env文件
           OPENAI_API_KEY=sk-你的key
           OPENAI_BASE_URL=https://api.deepseek.com
           OPENAI_MODEL=deepseek-chat
