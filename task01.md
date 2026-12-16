@@ -2,26 +2,26 @@
 ## 笔记
 - Agent = 模型 + 循环 + 工具
   1. 模型（model-大脑）缺模型成传统编程产物
-根据已有的文本，猜后面的内容
+  根据已有的文本，猜后面的内容
   2. 循环（loop-骨架）缺模型成一次性
-观察 → 思考 → 行动 → 再观察 → 再思考
-先看、再想、然后动手，根据结果修正，直到把事情做成
-  3. 工具（tools-手脚）缺工具成只会聊天
-获取外部信息，比如：读文件、执行命令、查数据库、发请求
+  观察 → 思考 → 行动 → 再观察 → 再思考
+  先看、再想、然后动手，根据结果修正，直到把事情做成
+  4. 工具（tools-手脚）缺工具成只会聊天
+  获取外部信息，比如：读文件、执行命令、查数据库、发请求
 
 - 环境
   1.介绍
     1.1 API
-DeepSeek API 文档见 https://api-docs.deepseek.com/zh-cn/
+    DeepSeek API 文档见 https://api-docs.deepseek.com/zh-cn/
     1.2 Python 版本建议 3.11 以上
-`pip install "agentscope>=2.0,<3" python-dotenv  # 2.x 版本把消息、工具、事件、状态拆成了各自独立的对象`
-<img width="1792" height="360" alt="image" src="https://github.com/user-attachments/assets/30bbf07b-4307-4a98-8b1a-32d1e3b0436f" />
-要先启用这个环境再用pip
-```
-python -c "import agentscope; print(agentscope.__version__)"
-# 2.x
-```
-AgentScope 官方文档见 https://docs.agentscope.io/zh/versions/2.0.11
+    `pip install "agentscope>=2.0,<3" python-dotenv  # 2.x 版本把消息、工具、事件、状态拆成了各自独立的对象`
+    <img width="1792" height="360" alt="image" src="https://github.com/user-attachments/assets/30bbf07b-4307-4a98-8b1a-32d1e3b0436f" />
+    要先启用这个环境再用pip
+    ```
+    python -c "import agentscope; print(agentscope.__version__)"
+    # 2.x
+    ```
+    AgentScope 官方文档见 https://docs.agentscope.io/zh/versions/2.0.11
   2. 如何接入模型
   .env文件
 ```
