@@ -12,6 +12,7 @@
 - 环境
   1. 介绍
       1. API
+         
          DeepSeek API 文档见 https://api-docs.deepseek.com/zh-cn/
       3. Python 版本建议 3.11 以上
     `pip install "agentscope>=2.0,<3" python-dotenv  # 2.x 版本把消息、工具、事件、状态拆成了各自独立的对象`
