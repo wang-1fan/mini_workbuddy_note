@@ -10,7 +10,7 @@
   获取外部信息，比如：读文件、执行命令、查数据库、发请求
 
 - 环境
-  1.介绍
+  1. 介绍
     1.1. API
     DeepSeek API 文档见 https://api-docs.deepseek.com/zh-cn/
     1.2. Python 版本建议 3.11 以上
