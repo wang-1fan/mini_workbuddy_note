@@ -169,5 +169,6 @@
           print("\n（已中断）")
   ```
   运行  
-  ` cd code/ch01 && python main.py `  
+  ` cd code/ch01 && python main.py `
+  
   <img width="1450" height="256" alt="image" src="https://github.com/user-attachments/assets/7b3b5498-ddcd-4603-ada5-29642479bfd8" />
