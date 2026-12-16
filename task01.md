@@ -26,19 +26,19 @@
           ```
           AgentScope 官方文档见 https://docs.agentscope.io/zh/versions/2.0.11
   2. 如何接入模型
-  .env文件
-```
-OPENAI_API_KEY=sk-你的key
-OPENAI_BASE_URL=https://api.deepseek.com
-OPENAI_MODEL=deepseek-chat
-```
-base_url 的取值:
-| 服务商 | OPENAI_BASE_URL |
-| DeepSeek | https://api.deepseek.com |
-| 阿里百炼（兼容模式） | https://dashscope.aliyuncs.com/compatible-mode/v1 |
-| 月之暗面	| https://api.moonshot.cn/v1 |
-| 本地 Ollama | http://localhost:11434/v1 |
-| vLLM | http://你的服务器:8000/v1 |
+      1. .env文件
+          ```
+          OPENAI_API_KEY=sk-你的key
+          OPENAI_BASE_URL=https://api.deepseek.com
+          OPENAI_MODEL=deepseek-chat
+          ```
+          base_url 的取值:
+          | 服务商 | OPENAI_BASE_URL |
+          | DeepSeek | https://api.deepseek.com |
+          | 阿里百炼（兼容模式） | https://dashscope.aliyuncs.com/compatible-mode/v1 |
+          | 月之暗面	| https://api.moonshot.cn/v1 |
+          | 本地 Ollama | http://localhost:11434/v1 |
+          | vLLM | http://你的服务器:8000/v1 |
 
   3. 和 agent 对话
 ```
