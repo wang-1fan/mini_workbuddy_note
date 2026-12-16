@@ -14,7 +14,10 @@
       1. API  
          DeepSeek API 文档见 https://api-docs.deepseek.com/zh-cn/
       3. Python 版本建议 3.11 以上  
-    `pip install "agentscope>=2.0,<3" python-dotenv  # 2.x 版本把消息、工具、事件、状态拆成了各自独立的对象`
+    ```
+    pip install "agentscope>=2.0,<3" python-dotenv
+# 2.x 版本把消息、工具、事件、状态拆成了各自独立的对象`
+    ```
     <img width="1792" height="360" alt="image" src="https://github.com/user-attachments/assets/30bbf07b-4307-4a98-8b1a-32d1e3b0436f" />
     要先启用这个环境再用pip
     ```
